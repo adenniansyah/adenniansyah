@@ -1,7 +1,3 @@
-<p align="center">
-<img src="WhatsApp%20Image%202026-12-01%20at%2020.40.59.jpeg" width="260" alt="Arjuanda Denniansyah" />
-</p>
-
 <h1 align="center">Hi 👋, I'm Arjuanda Denniansyah</h1>
 <h3 align="center">Junior Full-Stack Developer (Laravel, React & MySQL) from Indonesia</h3>
 
